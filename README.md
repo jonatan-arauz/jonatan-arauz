@@ -47,6 +47,7 @@
 <p align="center">
   <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/cert-scrum.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF)"></a>
   <a href="https://www.skills.google/paths/36"><img src="assets/cert-googlecloud.svg" width="100%" alt="Google Cloud Computing Foundations, in progress"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32"><img src="assets/cert-googlecloud-badges.svg" width="100%" alt="Google Cloud skill badges earned (December 2026): Implementing Cloud Load Balancing for Compute Engine, Set Up an App Dev Environment on Google Cloud, Build a Secure Google Cloud Network, Prepare Data for ML APIs on Google Cloud"></a>
 </p>
 
 <img src="assets/title-activity.svg" width="100%" alt="GitHub activity">
