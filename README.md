@@ -21,19 +21,19 @@
 <img src="assets/title-projects.svg" width="100%" alt="Featured projects">
 
 <p align="center">
-  <a href="https://github.com/MementoMoriX29/cletaeats"><img src="assets/card-cletaeats-v2.svg" width="49%" alt="CletaEats — food delivery platform"></a>
-  <a href="https://github.com/MementoMoriX29/db-monitoring-tool"><img src="assets/card-db-monitor.svg" width="49%" alt="DB Monitor — monitoring dashboard for SQL Server and Oracle"></a>
+  <a href="https://github.com/jonatan-arauz/cletaeats"><img src="assets/card-cletaeats-v2.svg" width="49%" alt="CletaEats — food delivery platform"></a>
+  <a href="https://github.com/jonatan-arauz/db-monitoring-tool"><img src="assets/card-db-monitor.svg" width="49%" alt="DB Monitor — monitoring dashboard for SQL Server and Oracle"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/MementoMoriX29/vision-rover-challenge"><img src="assets/card-vision-rover-v3.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
-  <a href="https://github.com/MementoMoriX29/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial-v2.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
+  <a href="https://github.com/jonatan-arauz/vision-rover-challenge"><img src="assets/card-vision-rover-v3.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
+  <a href="https://github.com/jonatan-arauz/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial-v2.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
 </p>
 
 <p align="center">
   <a href="https://cletaeats.duckdns.org"><b>CletaEats live demo</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/MementoMoriX29/cletaeats/releases/latest"><b>Android app</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/MementoMoriX29/cletaeats/blob/main/docs/paper/cletaeats_paper.pdf"><b>Paper</b></a>
+  <a href="https://github.com/jonatan-arauz/cletaeats/releases/latest"><b>Android app</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/jonatan-arauz/cletaeats/blob/main/docs/paper/cletaeats_paper.pdf"><b>Paper</b></a>
 </p>
 
 <img src="assets/title-stack.svg" width="100%" alt="Tech stack">
@@ -47,26 +47,29 @@
 <p align="center">
   <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/cert-scrum.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF)"></a>
   <a href="https://www.skills.google/paths/36"><img src="assets/cert-googlecloud.svg" width="100%" alt="Google Cloud Computing Foundations, in progress"></a>
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32"><img src="assets/cert-googlecloud-badges.svg" width="100%" alt="Google Cloud skill badges earned (December 2026): Implementing Cloud Load Balancing for Compute Engine, Set Up an App Dev Environment on Google Cloud, Build a Secure Google Cloud Network, Prepare Data for ML APIs on Google Cloud"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231658"><b>Load Balancing</b></a> &nbsp;·&nbsp;
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231731"><b>App Dev Environment</b></a> &nbsp;·&nbsp;
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30232028"><b>Secure Network</b></a> &nbsp;·&nbsp;
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30255940"><b>ML APIs</b></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231658"><img src="assets/badge-gc-load-balancing.svg" width="49%" alt="Google Cloud skill badge: Implementing Cloud Load Balancing for Compute Engine (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231731"><img src="assets/badge-gc-app-dev.svg" width="49%" alt="Google Cloud skill badge: Set Up an App Dev Environment on Google Cloud (opens the badge)"></a>
 </p>
+
+<p align="center">
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30232028"><img src="assets/badge-gc-secure-network.svg" width="49%" alt="Google Cloud skill badge: Build a Secure Google Cloud Network (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30255940"><img src="assets/badge-gc-ml-apis.svg" width="49%" alt="Google Cloud skill badge: Prepare Data for ML APIs on Google Cloud (opens the badge)"></a>
+</p>
+
 
 <img src="assets/title-activity.svg" width="100%" alt="GitHub activity">
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=MementoMoriX29&background=0d1117&border=1d3a2f&border_radius=14&ring=2BB58A&fire=F4B400&currStreakLabel=2BB58A&sideLabels=c9d1d9&dates=6E857A&currStreakNum=F2F5F3&sideNums=F2F5F3" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=jonatan-arauz&background=0d1117&border=1d3a2f&border_radius=14&ring=2BB58A&fire=F4B400&currStreakLabel=2BB58A&sideLabels=c9d1d9&dates=6E857A&currStreakNum=F2F5F3&sideNums=F2F5F3" alt="GitHub streak">
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MementoMoriX29/MementoMoriX29/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/MementoMoriX29/MementoMoriX29/output/snake.svg" width="100%" alt="Contribution graph eaten by a snake">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jonatan-arauz/jonatan-arauz/output/snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/jonatan-arauz/jonatan-arauz/output/snake.svg" width="100%" alt="Contribution graph eaten by a snake">
   </picture>
 </p>
 
