@@ -56,5 +56,7 @@
 
 <p align="center">
   <img src="assets/sloth-wave.gif" width="140" alt="Sloth waving"><br>
-  <b>Open to internships from February 2027.</b> Let's talk: <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr">jonatan.arauz.jarquin@est.una.ac.cr</a>
+  <b>Open to internships from February 2027.</b> Let's talk:<br>
+  <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr">jonatan.arauz.jarquin@est.una.ac.cr</a> (primary) &nbsp;·&nbsp;
+  <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr">jonatan.arauzjarquin@ucr.ac.cr</a>
 </p>
