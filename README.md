@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/j%C3%B3natan-arauz-b13136262/"><img src="assets/badge-linkedin.svg" height="34" alt="LinkedIn"></a>
   <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr"><img src="assets/badge-email-navy.svg" height="34" alt="Email: jonatan.arauzjarquin@ucr.ac.cr"></a>
+  <a href="assets/cv/Jonatan-Arauz-Jarquin-CV.pdf"><img src="assets/badge-cv.svg" height="34" alt="Resume (PDF)"></a>
 </p>
 
 <img src="assets/title-about-navy.svg" width="100%" alt="About me">
