@@ -1,13 +1,13 @@
 <p align="center">
-  <img src="assets/header-v2.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer">
+  <img src="assets/header-v2-navy.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer">
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/j%C3%B3natan-arauz-b13136262/"><img src="assets/badge-linkedin.svg" height="34" alt="LinkedIn"></a>
-  <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr"><img src="assets/badge-email.svg" height="34" alt="Email: jonatan.arauzjarquin@ucr.ac.cr"></a>
+  <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr"><img src="assets/badge-email-navy.svg" height="34" alt="Email: jonatan.arauzjarquin@ucr.ac.cr"></a>
 </p>
 
-<img src="assets/title-about.svg" width="100%" alt="About me">
+<img src="assets/title-about-navy.svg" width="100%" alt="About me">
 
 <img align="right" src="assets/sloth-hang.gif" width="150" alt="Sloth hanging from a branch">
 
@@ -18,7 +18,7 @@
 - Looking for a **professional practice internship** starting February 2027.
 - Atenas, Alajuela, Costa Rica · Spanish (native) · English
 
-<img src="assets/title-projects.svg" width="100%" alt="Featured projects">
+<img src="assets/title-projects-navy.svg" width="100%" alt="Featured projects">
 
 <p align="center">
   <a href="https://github.com/jonatan-arauz/cletaeats"><img src="assets/card-cletaeats-v4.svg" width="49%" alt="CletaEats — food delivery platform"></a>
@@ -36,34 +36,34 @@
   <a href="https://github.com/jonatan-arauz/cletaeats/blob/main/docs/paper/cletaeats_paper.pdf"><b>Paper</b></a>
 </p>
 
-<img src="assets/title-stack.svg" width="100%" alt="Tech stack">
+<img src="assets/title-stack-navy.svg" width="100%" alt="Tech stack">
 
 <p align="center">
-  <img src="assets/stack.svg" width="100%" alt="Kotlin, TypeScript, JavaScript, Java, C, SQL, React, Tailwind CSS, Vite, Android, Jetpack Compose, Node.js, Express, Socket.IO, MySQL, SQLite, Room, Docker, GitHub Actions, Google Cloud, Firebase, Linux, Git, Android Studio, Jest, LaTeX, Scrum, GitFlow">
+  <img src="assets/stack-navy.svg" width="100%" alt="Kotlin, TypeScript, JavaScript, Java, C, SQL, React, Tailwind CSS, Vite, Android, Jetpack Compose, Node.js, Express, Socket.IO, MySQL, SQLite, Room, Docker, GitHub Actions, Google Cloud, Firebase, Linux, Git, Android Studio, Jest, LaTeX, Scrum, GitFlow">
 </p>
 
-<img src="assets/title-certs.svg" width="100%" alt="Certifications">
+<img src="assets/title-certs-navy.svg" width="100%" alt="Certifications">
 
 <p align="center">
-  <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/cert-scrum.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF)"></a>
-  <a href="https://www.skills.google/paths/36"><img src="assets/cert-googlecloud.svg" width="100%" alt="Google Cloud Computing Foundations, in progress"></a>
-</p>
-
-<p align="center">
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231658"><img src="assets/badge-gc-load-balancing.svg" width="49%" alt="Google Cloud skill badge: Implementing Cloud Load Balancing for Compute Engine (opens the badge)"></a>
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231731"><img src="assets/badge-gc-app-dev.svg" width="49%" alt="Google Cloud skill badge: Set Up an App Dev Environment on Google Cloud (opens the badge)"></a>
+  <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/cert-scrum-navy.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF)"></a>
+  <a href="https://www.skills.google/paths/36"><img src="assets/cert-googlecloud-navy.svg" width="100%" alt="Google Cloud Computing Foundations, in progress"></a>
 </p>
 
 <p align="center">
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30232028"><img src="assets/badge-gc-secure-network.svg" width="49%" alt="Google Cloud skill badge: Build a Secure Google Cloud Network (opens the badge)"></a>
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30255940"><img src="assets/badge-gc-ml-apis.svg" width="49%" alt="Google Cloud skill badge: Prepare Data for ML APIs on Google Cloud (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231658"><img src="assets/badge-gc-load-balancing-navy.svg" width="49%" alt="Google Cloud skill badge: Implementing Cloud Load Balancing for Compute Engine (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231731"><img src="assets/badge-gc-app-dev-navy.svg" width="49%" alt="Google Cloud skill badge: Set Up an App Dev Environment on Google Cloud (opens the badge)"></a>
+</p>
+
+<p align="center">
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30232028"><img src="assets/badge-gc-secure-network-navy.svg" width="49%" alt="Google Cloud skill badge: Build a Secure Google Cloud Network (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30255940"><img src="assets/badge-gc-ml-apis-navy.svg" width="49%" alt="Google Cloud skill badge: Prepare Data for ML APIs on Google Cloud (opens the badge)"></a>
 </p>
 
 
-<img src="assets/title-activity.svg" width="100%" alt="GitHub activity">
+<img src="assets/title-activity-navy.svg" width="100%" alt="GitHub activity">
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jonatan-arauz&background=0d1117&border=1d3a2f&border_radius=14&ring=2BB58A&fire=F4B400&currStreakLabel=2BB58A&sideLabels=c9d1d9&dates=6E857A&currStreakNum=F2F5F3&sideNums=F2F5F3" alt="GitHub streak">
+  <img src="https://streak-stats.demolab.com?user=jonatan-arauz&background=0d1117&border=1f2e4a&border_radius=14&ring=5B8FD9&fire=C3CBD6&currStreakLabel=5B8FD9&sideLabels=c9d1d9&dates=7385A2&currStreakNum=F2F5F3&sideNums=F2F5F3" alt="GitHub streak">
 </p>
 
 <p align="center">
