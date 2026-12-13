@@ -12,7 +12,7 @@
 
 - Final-year **Information Systems Engineering** student at Universidad Nacional (UNA), also taking **Electrical Engineering** courses at Universidad de Costa Rica (UCR). Associate degree in Application Programming.
 - I build apps end to end (web, REST API, database and Android) and ship them: CletaEats runs a 65-endpoint API on Oracle Cloud, covered by 87 integration tests.
-- Currently in the Google Cloud Career Launchpad scholarship. Spanish (native) · English (B2).
+- Currently in the Google Cloud Career Launchpad scholarship. Spanish (native) · English (B2, [EF SET 60/100](https://cert.efset.org/en/wuYhkE)).
 
 ## Featured projects
 
