@@ -21,13 +21,13 @@
 <img src="assets/title-projects.svg" width="100%" alt="Featured projects">
 
 <p align="center">
-  <a href="https://github.com/jonatan-arauz/cletaeats"><img src="assets/card-cletaeats-v2.svg" width="49%" alt="CletaEats — food delivery platform"></a>
-  <a href="https://github.com/jonatan-arauz/db-monitoring-tool"><img src="assets/card-db-monitor.svg" width="49%" alt="DB Monitor — monitoring dashboard for SQL Server and Oracle"></a>
+  <a href="https://github.com/jonatan-arauz/cletaeats"><img src="assets/card-cletaeats-v4.svg" width="49%" alt="CletaEats — food delivery platform"></a>
+  <a href="https://github.com/jonatan-arauz/db-monitoring-tool"><img src="assets/card-db-monitor-v4.svg" width="49%" alt="DB Monitor — monitoring dashboard for SQL Server and Oracle"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/jonatan-arauz/vision-rover-challenge"><img src="assets/card-vision-rover-v3.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
-  <a href="https://github.com/jonatan-arauz/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial-v2.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
+  <a href="https://github.com/jonatan-arauz/vision-rover-challenge"><img src="assets/card-vision-rover-v4.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
+  <a href="https://github.com/jonatan-arauz/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial-v4.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
 </p>
 
 <p align="center">
