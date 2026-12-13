@@ -16,7 +16,7 @@
 - I build apps end to end: web, API, database and Android.
 - Currently learning **Google Cloud** (Google Cloud Career Launchpad scholarship).
 - Looking for a **professional practice internship** starting February 2027.
-- Atenas, Alajuela, Costa Rica · Spanish (native) · English
+- Atenas, Alajuela, Costa Rica · Spanish (native) · English (B2)
 
 <img src="assets/title-projects-navy.svg" width="100%" alt="Featured projects">
 
@@ -26,14 +26,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/jonatan-arauz/vision-rover-challenge"><img src="assets/card-vision-rover-v4.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
-  <a href="https://github.com/jonatan-arauz/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial-v4.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
+  <b>CletaEats:</b> &nbsp;<a href="https://cletaeats.duckdns.org">Live demo</a> &nbsp;·&nbsp;
+  <a href="https://github.com/jonatan-arauz/cletaeats/releases/latest">Android app</a> &nbsp;·&nbsp;
+  <a href="https://github.com/jonatan-arauz/cletaeats/blob/main/docs/paper/cletaeats_paper.pdf">Paper</a>
 </p>
 
 <p align="center">
-  <a href="https://cletaeats.duckdns.org"><b>CletaEats live demo</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/jonatan-arauz/cletaeats/releases/latest"><b>Android app</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/jonatan-arauz/cletaeats/blob/main/docs/paper/cletaeats_paper.pdf"><b>Paper</b></a>
+  <a href="https://github.com/jonatan-arauz/vision-rover-challenge"><img src="assets/card-vision-rover-v4.svg" width="49%" alt="Vision Rover Challenge — two autonomous ESP32 rovers"></a>
+  <a href="https://github.com/jonatan-arauz/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial-v4.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
 </p>
 
 <img src="assets/title-stack-navy.svg" width="100%" alt="Tech stack">
