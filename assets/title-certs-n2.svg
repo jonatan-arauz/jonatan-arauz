@@ -15,6 +15,11 @@
   @media (prefers-reduced-motion:reduce){*{animation:none!important}}
   .scan{animation:scan 4.5s cubic-bezier(.5,0,.5,1) infinite}
   @keyframes scan{from{stroke-dashoffset:140}to{stroke-dashoffset:-1000}}
+
+  .run,.run2{display:none}
+  .grid,.corner{animation:none!important}
+  .corner{opacity:.8}
+  .scan,.hl{animation:none!important}
 </style>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
