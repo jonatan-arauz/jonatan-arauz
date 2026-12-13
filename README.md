@@ -50,6 +50,13 @@
   <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32"><img src="assets/cert-googlecloud-badges.svg" width="100%" alt="Google Cloud skill badges earned (December 2026): Implementing Cloud Load Balancing for Compute Engine, Set Up an App Dev Environment on Google Cloud, Build a Secure Google Cloud Network, Prepare Data for ML APIs on Google Cloud"></a>
 </p>
 
+<p align="center">
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231658"><b>Load Balancing</b></a> &nbsp;·&nbsp;
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231731"><b>App Dev Environment</b></a> &nbsp;·&nbsp;
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30232028"><b>Secure Network</b></a> &nbsp;·&nbsp;
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30255940"><b>ML APIs</b></a>
+</p>
+
 <img src="assets/title-activity.svg" width="100%" alt="GitHub activity">
 
 <p align="center">
