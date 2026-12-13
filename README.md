@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-v2-n2.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer">
+  <img src="assets/header-v3.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer. Open to internships from February 2027.">
 </p>
 
 <p align="center">
@@ -8,21 +8,16 @@
   <a href="assets/cv/Jonatan-Arauz-Jarquin-CV.pdf"><img src="assets/badge-cv.svg" height="34" alt="Resume (PDF)"></a>
 </p>
 
-<img src="assets/title-about-n2.svg" width="100%" alt="About me">
+## About me
 
-<img align="right" src="assets/sloth-hang.gif" width="150" alt="Sloth hanging from a branch">
+- Final-year **Information Systems Engineering** student at Universidad Nacional (UNA), also taking **Electrical Engineering** courses at Universidad de Costa Rica (UCR). Associate degree in Application Programming.
+- I build apps end to end (web, REST API, database and Android) and ship them: CletaEats runs a 65-endpoint API on Oracle Cloud, covered by 87 integration tests.
+- Currently in the Google Cloud Career Launchpad scholarship. Spanish (native) · English (B2).
 
-- Final-year **Information Systems Engineering** student at Universidad Nacional (UNA): only the professional practice and one elective left. Also studying **Electrical Engineering** at Universidad de Costa Rica (UCR).
-- **Associate degree (Diplomado) in Application Programming** from UNA.
-- I build apps end to end: web, API, database and Android.
-- Currently learning **Google Cloud** (Google Cloud Career Launchpad scholarship).
-- Looking for a **professional practice internship** starting February 2027.
-- Atenas, Alajuela, Costa Rica · Spanish (native) · English (B2)
-
-<img src="assets/title-projects-n2.svg" width="100%" alt="Featured projects">
+## Featured projects
 
 <p align="center">
-  <a href="https://github.com/jonatan-arauz/cletaeats"><img src="assets/card-cletaeats-v6.svg" width="49%" alt="CletaEats — food delivery platform"></a>
+  <a href="https://github.com/jonatan-arauz/cletaeats"><img src="assets/card-cletaeats-v6.svg" width="49%" alt="CletaEats — food delivery platform with web, Android and API, live on Oracle Cloud"></a>
   <a href="https://github.com/jonatan-arauz/db-monitoring-tool"><img src="assets/card-db-monitor-v6.svg" width="49%" alt="DB Monitor — monitoring dashboard for SQL Server and Oracle"></a>
 </p>
 
@@ -37,13 +32,13 @@
   <a href="https://github.com/jonatan-arauz/red-empresarial-packet-tracer"><img src="assets/card-red-empresarial-v6.svg" width="49%" alt="Enterprise network — OSPF, EIGRP, RIP, VLANs, NAT and ACLs in Cisco Packet Tracer"></a>
 </p>
 
-<img src="assets/title-stack-n2.svg" width="100%" alt="Tech stack">
+## Tech stack
 
 <p align="center">
-  <img src="assets/stack-n2.svg" width="100%" alt="Kotlin, TypeScript, JavaScript, Java, C, SQL, React, Tailwind CSS, Vite, Android, Jetpack Compose, Node.js, Express, Socket.IO, MySQL, SQLite, Room, Docker, GitHub Actions, Google Cloud, Firebase, Linux, Git, Android Studio, Jest, LaTeX, Scrum, GitFlow">
+  <img src="assets/stack-v3.svg" width="100%" alt="Languages: Kotlin, TypeScript, JavaScript, Java, Python, C, SQL. Frontend and mobile: React, Tailwind CSS, Vite, Android, Jetpack Compose. Backend: Node.js, Express, Socket.IO. Databases: MySQL, SQL Server, Oracle, SQLite, Room. Cloud and DevOps: Docker, GitHub Actions, Google Cloud, Oracle Cloud, Firebase, Linux. Tools and practices: Git, Android Studio, Vitest, Azure DevOps, Scrum.">
 </p>
 
-<img src="assets/title-certs-n2.svg" width="100%" alt="Certifications">
+## Certifications
 
 <p align="center">
   <a href="assets/certificates/scrum-fundamentals-certified.pdf"><img src="assets/cert-scrum-n2.svg" width="100%" alt="Scrum Fundamentals Certified (SFC), SCRUMstudy, April 2026 (opens the certificate PDF)"></a>
@@ -51,30 +46,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231658"><img src="assets/badge-gc-load-balancing-n2.svg" width="49%" alt="Google Cloud skill badge: Implementing Cloud Load Balancing for Compute Engine (opens the badge)"></a>
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231731"><img src="assets/badge-gc-app-dev-n2.svg" width="49%" alt="Google Cloud skill badge: Set Up an App Dev Environment on Google Cloud (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231658"><img src="assets/badge-sm-load-balancing.svg" width="24%" alt="Google Cloud skill badge: Implementing Cloud Load Balancing for Compute Engine (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231731"><img src="assets/badge-sm-app-dev.svg" width="24%" alt="Google Cloud skill badge: Set Up an App Dev Environment on Google Cloud (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30232028"><img src="assets/badge-sm-secure-network.svg" width="24%" alt="Google Cloud skill badge: Build a Secure Google Cloud Network (opens the badge)"></a>
+  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30255940"><img src="assets/badge-sm-ml-apis.svg" width="24%" alt="Google Cloud skill badge: Prepare Data for ML APIs on Google Cloud (opens the badge)"></a>
 </p>
 
-<p align="center">
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30232028"><img src="assets/badge-gc-secure-network-n2.svg" width="49%" alt="Google Cloud skill badge: Build a Secure Google Cloud Network (opens the badge)"></a>
-  <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30255940"><img src="assets/badge-gc-ml-apis-n2.svg" width="49%" alt="Google Cloud skill badge: Prepare Data for ML APIs on Google Cloud (opens the badge)"></a>
-</p>
-
-
-<img src="assets/title-activity-n2.svg" width="100%" alt="GitHub activity">
+---
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=jonatan-arauz&background=0d1117&border=1f2e4a&border_radius=14&ring=5B8FD9&fire=C3CBD6&currStreakLabel=5B8FD9&sideLabels=c9d1d9&dates=7385A2&currStreakNum=F2F5F3&sideNums=F2F5F3" alt="GitHub streak">
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jonatan-arauz/jonatan-arauz/output/snake-dark.svg">
-    <img src="https://raw.githubusercontent.com/jonatan-arauz/jonatan-arauz/output/snake.svg" width="100%" alt="Contribution graph eaten by a snake">
-  </picture>
-</p>
-
-<p align="center">
-  <img src="assets/sloth-wave.gif" width="170" alt="Sloth waving goodbye"><br>
-  <sub>Thanks for stopping by</sub>
+  <img src="assets/sloth-wave.gif" width="140" alt="Sloth waving"><br>
+  <b>Open to internships from February 2027.</b> Let's talk: <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr">jonatan.arauzjarquin@ucr.ac.cr</a>
 </p>

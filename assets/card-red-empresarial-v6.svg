@@ -27,6 +27,7 @@
   .grid,.corner{animation:none!important}
   .corner{opacity:.8}
   .scan,.hl{animation:none!important}
+  .up{animation:none!important}
 </style>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
