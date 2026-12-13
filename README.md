@@ -21,8 +21,8 @@
 <img src="assets/title-projects-navy.svg" width="100%" alt="Featured projects">
 
 <p align="center">
-  <a href="https://github.com/jonatan-arauz/cletaeats"><img src="assets/card-cletaeats-v4.svg" width="49%" alt="CletaEats — food delivery platform"></a>
-  <a href="https://github.com/jonatan-arauz/db-monitoring-tool"><img src="assets/card-db-monitor-v4.svg" width="49%" alt="DB Monitor — monitoring dashboard for SQL Server and Oracle"></a>
+  <a href="https://github.com/jonatan-arauz/cletaeats"><img src="assets/card-cletaeats-v5.svg" width="49%" alt="CletaEats — food delivery platform"></a>
+  <a href="https://github.com/jonatan-arauz/db-monitoring-tool"><img src="assets/card-db-monitor-v5.svg" width="49%" alt="DB Monitor — monitoring dashboard for SQL Server and Oracle"></a>
 </p>
 
 <p align="center">
