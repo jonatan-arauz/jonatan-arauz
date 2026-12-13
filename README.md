@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/j%C3%B3natan-arauz-b13136262/"><img src="assets/badge-linkedin.svg" height="34" alt="LinkedIn"></a>
-  <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr"><img src="assets/badge-email-n2.svg" height="34" alt="Email: jonatan.arauzjarquin@ucr.ac.cr"></a>
+  <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr"><img src="assets/badge-email-n2.svg" height="34" alt="Email: jonatan.arauz.jarquin@est.una.ac.cr"></a>
   <a href="assets/cv/Jonatan-Arauz-Jarquin-CV.pdf"><img src="assets/badge-cv.svg" height="34" alt="Resume (PDF)"></a>
 </p>
 
@@ -35,7 +35,7 @@
 ## Tech stack
 
 <p align="center">
-  <img src="assets/stack-v3.svg" width="100%" alt="Languages: Kotlin, TypeScript, JavaScript, Java, Python, C, SQL. Frontend and mobile: React, Tailwind CSS, Vite, Android, Jetpack Compose. Backend: Node.js, Express, Socket.IO. Databases: MySQL, SQL Server, Oracle, SQLite, Room. Cloud and DevOps: Docker, GitHub Actions, Google Cloud, Oracle Cloud, Firebase, Linux. Tools and practices: Git, Android Studio, Vitest, Azure DevOps, Scrum.">
+  <img src="assets/stack-v4.svg" width="100%" alt="Languages: Kotlin, TypeScript, JavaScript, Java, Python, C, SQL. Frontend and mobile: React, Tailwind CSS, Vite, Android, Jetpack Compose. Backend: Node.js, Express, Socket.IO. Databases: MySQL, SQL Server, Oracle, SQLite, Room. Cloud and DevOps: Docker, GitHub Actions, Google Cloud, Oracle Cloud, Firebase, Linux. Tools and practices: Git, Android Studio, Vitest, Azure DevOps, Scrum, LaTeX.">
 </p>
 
 ## Certifications
@@ -56,5 +56,5 @@
 
 <p align="center">
   <img src="assets/sloth-wave.gif" width="140" alt="Sloth waving"><br>
-  <b>Open to internships from February 2027.</b> Let's talk: <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr">jonatan.arauzjarquin@ucr.ac.cr</a>
+  <b>Open to internships from February 2027.</b> Let's talk: <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr">jonatan.arauz.jarquin@est.una.ac.cr</a>
 </p>
