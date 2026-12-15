@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-v3.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer. Open to internships from February 2027.">
+  <img src="assets/header-glitch.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer. Open to internships from February 2027.">
 </p>
 
 <p align="center">
@@ -22,8 +22,8 @@
 </p>
 
 <p align="center">
-  <b>CletaEats:</b> &nbsp;<a href="https://cletaeats.duckdns.org">Live demo</a> &nbsp;·&nbsp;
-  <a href="https://github.com/jonatan-arauz/cletaeats/releases/latest">Android app</a> &nbsp;·&nbsp;
+  <b>CletaEats:</b>  <a href="https://cletaeats.duckdns.org">Live demo</a>  · 
+  <a href="https://github.com/jonatan-arauz/cletaeats/releases/latest">Android app</a>  · 
   <a href="https://github.com/jonatan-arauz/cletaeats/blob/main/docs/paper/cletaeats_paper.pdf">Paper</a>
 </p>
 
@@ -57,6 +57,6 @@
 <p align="center">
   <img src="assets/sloth-wave.gif" width="140" alt="Sloth waving"><br>
   <b>Open to internships from February 2027.</b> Let's talk:<br>
-  <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr">jonatan.arauz.jarquin@est.una.ac.cr</a> (primary) &nbsp;·&nbsp;
+  <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr">jonatan.arauz.jarquin@est.una.ac.cr</a> (primary)  · 
   <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr">jonatan.arauzjarquin@ucr.ac.cr</a>
 </p>
