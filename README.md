@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-glitch.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer. Open to internships from February 2027.">
+  <img src="assets/header-v3.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer. Open to internships from February 2027.">
 </p>
 
 <p align="center">
