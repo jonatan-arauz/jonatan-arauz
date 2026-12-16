@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header-v3.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer. Open to internships from February 2027.">
+  <img src="assets/header-xmas.svg" width="100%" alt="Jónatan Arauz Jarquín — Information Systems Engineering student, full-stack and Android developer. Open to internships and junior roles, available now.">
 </p>
 
 <p align="center">
@@ -56,7 +56,6 @@
 
 <p align="center">
   <img src="assets/sloth-wave.gif" width="140" alt="Sloth waving"><br>
-  <b>Open to internships from February 2027.</b> Let's talk:<br>
-  <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr">jonatan.arauz.jarquin@est.una.ac.cr</a> (primary)  · 
-  <a href="mailto:jonatan.arauzjarquin@ucr.ac.cr">jonatan.arauzjarquin@ucr.ac.cr</a>
+  <b>Open to internships and junior roles, available now.</b> Let's talk:<br>
+  <a href="mailto:jonatan.arauz.jarquin@est.una.ac.cr">jonatan.arauz.jarquin@est.una.ac.cr</a>
 </p>
