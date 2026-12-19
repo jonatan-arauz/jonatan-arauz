@@ -50,6 +50,7 @@
   <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30231731"><img src="assets/badge-sm-app-dev.svg" width="24%" alt="Google Cloud skill badge: Set Up an App Dev Environment on Google Cloud (opens the badge)"></a>
   <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30232028"><img src="assets/badge-sm-secure-network.svg" width="24%" alt="Google Cloud skill badge: Build a Secure Google Cloud Network (opens the badge)"></a>
   <a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32/badges/30255940"><img src="assets/badge-sm-ml-apis.svg" width="24%" alt="Google Cloud skill badge: Prepare Data for ML APIs on Google Cloud (opens the badge)"></a>
+<a href="https://www.skills.google/public_profiles/b5579638-5f6b-4f37-b0ff-b4995c084f32"><img src="assets/cert-genai-leader.svg" width="100%" alt="Google Cloud Generative AI Leader learning path, 5 course badges completed (opens public profile)"></a>
 </p>
 
 ---
